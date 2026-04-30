@@ -1,0 +1,13 @@
+{
+    "target_directory": "./files_to_organize",
+    "archive_date_format": "%Y-%m-%d",
+    "rules": {
+        ".pdf": "Documents/PDF",
+        ".docx": "Documents/Word",
+        ".xlsx": "Documents/Excel",
+        ".jpg": "Media/Images",
+        ".png": "Media/Images",
+        ".zip": "Archives",
+        ".log": "System_Logs"
+    }
+}
